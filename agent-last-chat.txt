@@ -1,0 +1,1 @@
+claude --resume 3d0a3567-ff9a-4998-afcc-a54d11808063 - 01/01/2027 simpler version make work
